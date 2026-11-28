@@ -20,7 +20,7 @@ The surname in the screenshots is blacked out for privacy.
 
 ### What changes
 
-- Only `UI/Details.lua` changes (52 lines added).
+- Only `UI/Details.lua` changes (50 lines added).
 - An edit box with no border lies over the name. It always holds the name, with
   see-through text, so the name looks the same as before.
 - On click, the box shows the name selected and the normal name label hides. Esc,
