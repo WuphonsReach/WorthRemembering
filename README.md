@@ -20,15 +20,18 @@ The surname in the screenshots is blacked out for privacy.
 
 ### What changes
 
-- Only `UI/Details.lua` changes (50 lines added).
+- Only `UI/Details.lua` changes (58 lines added).
 - An edit box with no border lies over the name. It always holds the name, with
   see-through text, so the name looks the same as before.
-- On click, the box shows the name selected and the normal name label hides. Esc,
-  Enter or a click elsewhere puts the label back. Typing changes nothing.
-- It copies `ns.TargetNameFor(record)`: "Name Surname" on Forever and "Name-Realm" on
-  retail. On Forever, mail accepts "Name Surname".
+- On click, the box shows the name selected and the normal name label hides. Esc or
+  Enter puts the label back. Typing changes nothing.
+- It copies `ns.TargetNameFor(record)`, the name as `/target` takes it. On Forever that
+  is "Name Surname", and mail accepts it. A record known only by its GUID has no name,
+  so the box doesn't show for it.
 - "Select a player" still works as the link to the Players tab. The box shows only for
   a real player.
+- Like the About tab's boxes, the box keeps the keyboard until you press Esc or Enter.
+  A click elsewhere doesn't release it. I left this as it is, to match the About tab.
 
 ### Why the box always holds the name
 
