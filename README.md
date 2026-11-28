@@ -45,6 +45,6 @@ as on the About tab, one click selects the whole name.
 - I tested the same method on Forever as a small separate addon that hooks
   `ShowPlayerDetails`, `BuildDetailsPanel` and `RefreshDetails`. Copy and paste into
   the mail "To" box works, and one click selects the whole name.
-- This patch moves that code into `UI/Details.lua`. It is not yet tested in game as
-  a patch, and not tested on retail.
+- I then tested this patch itself on Forever (on top of 1.3.1). The name behaves the
+  same as the email box on the About tab. It is not tested on retail.
 - I did not add a changelog entry, so that you can word it as you like.
