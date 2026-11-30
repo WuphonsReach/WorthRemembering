@@ -97,7 +97,7 @@ ns.TOURS = {
 		{
 			page = "general", box = "Main", side = "right", marks = { "options.look" },
 			title = "Themes and fonts",
-			text = "Pick a theme: Default, Dark, or EllesmereUI if you use it. Dark and EllesmereUI turn checkboxes into toggles and restyle the menus and the color picker.\n\nNext to it, pick any font the game has or your other addons share. Both change after a reload.",
+			text = "Pick a theme: Default, Dark, or EllesmereUI if you use it. Dark and EllesmereUI turn checkboxes into toggles and restyle the color picker.\n\nNext to it, pick any font the game has or your other addons share. Both change after a reload.",
 		},
 		{
 			page = "radial menu", box = "Radial Menu", side = "right", marks = { "options.radial.style" },
@@ -117,47 +117,6 @@ ns.TOURS = {
 		{
 			tab = "about",
 			title = "That's all for 1.3",
-			text = "Thanks for using Worth Remembering!",
-		},
-	},
-	["v1.2"] = {
-		{
-			title = "What's new in 1.2",
-			text = "A quick look at what's new.",
-		},
-		{
-			tab = "about", target = "about.tours", side = "below",
-			title = "Tours",
-			text = "Tours are new too! The basics tour walks through the main window and adding notes, and the settings tour through the Options pages worth knowing about. Take either one any time.",
-		},
-		{
-			page = "general", box = "Filters", side = "right",
-			title = "Filters",
-			text = "Hide the filters you don't use on the Players and History tabs. The filter bars now rearrange to fit, and wrap instead of overlapping in a narrow window.",
-		},
-		{
-			page = "general", box = "Nearby Window", side = "right", marks = { "options.nearby.hold", "options.nearby.clicks" },
-			title = "Nearby window",
-			text = "\"Hold for\" keeps players listed for a few seconds after they leave view, so they don't flicker in and out.\n\nClicking or double-clicking a row can now target them (out of combat).",
-		},
-		{
-			page = "general", box = "Danger Zone", side = "right",
-			title = "Danger zone",
-			text = "Clear Ignored empties your ignore list.\nReset UI now resets hidden filters too.",
-		},
-		{
-			tab = "statistics", target = "tab.statistics", side = "below",
-			marks = { "stats.total positive standing given", "stats.total negative standing given" },
-			title = "Statistics",
-			text = "Click Total Positive or Total Negative Standing Given to see just those entries on the History tab.",
-		},
-		{
-			title = "Times Seen",
-			text = "People joining your group now count as a sighting, so the people you play with regularly finally add up.\n\nIgnoring someone no longer stops their Times Seen from counting.",
-		},
-		{
-			tab = "about",
-			title = "That's all for 1.2",
 			text = "Thanks for using Worth Remembering!",
 		},
 	},

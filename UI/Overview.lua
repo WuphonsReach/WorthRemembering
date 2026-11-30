@@ -1447,7 +1447,6 @@ local function createMainFrame()
 	-- without this a dialog-style window can end up drawn behind them.
 	mainFrame:SetFrameStrata("HIGH")
 	mainFrame:SetToplevel(true)
-	mainFrame:SetMovable(true)
 	mainFrame:SetResizable(true)
 	mainFrame:SetClampedToScreen(true)
 	-- a max bound matters too: without it a resize-grip drag from an odd cursor/frame
@@ -1459,13 +1458,7 @@ local function createMainFrame()
 		mainFrame:SetMinResize(MIN_WIDTH, MIN_HEIGHT)
 		mainFrame:SetMaxResize(maxWidth, maxHeight)
 	end
-	mainFrame:EnableMouse(true)
-	mainFrame:RegisterForDrag("LeftButton")
-	mainFrame:SetScript("OnDragStart", mainFrame.StartMoving)
-	mainFrame:SetScript("OnDragStop", function()
-		mainFrame:StopMovingOrSizing()
-		savePosition()
-	end)
+	ns.MakeMovable(mainFrame, savePosition)
 	-- Border only, no bgFile: a tooltip-style bgFile stays slightly translucent even at
 	-- full backdrop-color alpha, so opacity comes entirely from the separate fill
 	-- texture below instead.

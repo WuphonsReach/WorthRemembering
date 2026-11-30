@@ -407,7 +407,7 @@ local function createPopup()
 	popup:SetScale(ns.GetSettings().uiScale)
 	ns.RestorePopupPosition(popup, "quickAdd")
 	ns.MakePopupDraggable(popup, "quickAdd")
-	popup:SetScript("OnMouseDown", function() popup:Raise() end)
+	popup:HookScript("OnMouseDown", function() popup:Raise() end)
 	-- closing without saving discards whatever was typed, so it doesn't carry over to
 	-- the next player
 	popup:SetScript("OnHide", function()

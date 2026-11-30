@@ -443,7 +443,7 @@ local function createPopup()
 		popup:SetMinResize(MIN_WIDTH, MIN_HEIGHT)
 		popup:SetMaxResize(UIParent:GetWidth(), UIParent:GetHeight())
 	end
-	popup:SetScript("OnMouseDown", function() popup:Raise() end)
+	popup:HookScript("OnMouseDown", function() popup:Raise() end)
 	if not Skin.Window(popup) then
 		popup:SetBackdrop({
 			edgeFile = "Interface/DialogFrame/UI-DialogBox-Border",
@@ -572,7 +572,7 @@ local function createConfirmPrompt()
 	confirmPrompt:SetClampedToScreen(true)
 	confirmPrompt:SetScale(ns.GetSettings().uiScale)
 	ns.MakePopupDraggable(confirmPrompt, "surveyConfirm")
-	confirmPrompt:SetScript("OnMouseDown", function() confirmPrompt:Raise() end)
+	confirmPrompt:HookScript("OnMouseDown", function() confirmPrompt:Raise() end)
 	if not Skin.Window(confirmPrompt) then
 		confirmPrompt:SetBackdrop({
 			edgeFile = "Interface/DialogFrame/UI-DialogBox-Border",

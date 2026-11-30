@@ -1,8 +1,8 @@
-## Interface: 16001, 120105
+## Interface: 16001, 120107
 ## Title: Worth Remembering
 ## Notes: Keep distinct, timestamped notes and a -100..+100 standing on players you meet.
 ## Author: Malice
-## Version: 1.3.1
+## Version: 1.3.2
 ## OptionalDeps: EllesmereUI
 ## SavedVariables: WorthRememberingDB
 ## IconTexture: Interface\AddOns\WorthRemembering\Media\MinimapIcon.png

@@ -74,7 +74,7 @@ local function createPopup()
 	popup:SetScale(ns.GetSettings().uiScale)
 	ns.RestorePopupPosition(popup, "editEntry")
 	ns.MakePopupDraggable(popup, "editEntry")
-	popup:SetScript("OnMouseDown", function() popup:Raise() end)
+	popup:HookScript("OnMouseDown", function() popup:Raise() end)
 	if not Skin.Window(popup) then
 		popup:SetBackdrop({
 			edgeFile = "Interface/DialogFrame/UI-DialogBox-Border",

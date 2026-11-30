@@ -2,6 +2,14 @@
 
 All notable changes to Worth Remembering are documented here.
 
+## [1.3.2] - 2026-11-29
+
+### Changed
+- Windows start moving as soon as you drag them, instead of after a short delay.
+
+### Fixed
+- Opening one of Worth Remembering's menus could stop the game's own player menus from working in combat ("tried to call the protected function" when setting a role). Worth Remembering no longer restyles menus, so they keep the game's look; EllesmereUI still skins them.
+
 ## [1.3.1] - 2026-11-27
 
 ### Added

@@ -5,6 +5,17 @@ local ns = WorthRemembering
 -- updated. most recent entry first.
 ns.CHANGELOG = {
 	{
+		version = "1.3.2", date = "2026-11-29", shipped = true,
+		sections = {
+			{ heading = "Changed", items = {
+				"Windows start moving as soon as you drag them, instead of after a short delay.",
+			}},
+			{ heading = "Fixed", items = {
+				"Opening one of Worth Remembering's menus could stop the game's own player menus from working in combat (\"tried to call the protected function\" when setting a role). Worth Remembering no longer restyles menus, so they keep the game's look; EllesmereUI still skins them.",
+			}},
+		},
+	},
+	{
 		version = "1.3.1", date = "2026-11-27", shipped = true,
 		sections = {
 			{ heading = "Added", items = {

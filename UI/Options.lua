@@ -1814,11 +1814,7 @@ local function createHelpPopupFrame(globalName, width, height, title)
 	popup:SetFrameStrata("DIALOG")
 	popup:SetToplevel(true)
 	popup:SetClampedToScreen(true)
-	popup:SetMovable(true)
-	popup:EnableMouse(true)
-	popup:RegisterForDrag("LeftButton")
-	popup:SetScript("OnDragStart", popup.StartMoving)
-	popup:SetScript("OnDragStop", popup.StopMovingOrSizing)
+	ns.MakeMovable(popup)
 	if not Skin.Window(popup) then
 		popup:SetBackdrop({
 			edgeFile = "Interface/DialogFrame/UI-DialogBox-Border",
