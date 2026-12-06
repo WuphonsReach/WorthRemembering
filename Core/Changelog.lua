@@ -5,6 +5,14 @@ local ns = WorthRemembering
 -- updated. most recent entry first.
 ns.CHANGELOG = {
 	{
+		version = "1.3.3", date = "2026-12-06", shipped = true,
+		sections = {
+			{ heading = "Fixed", items = {
+				"The Nearby window could cause a \"tried to call the protected function\" error when it showed or hid itself in combat, after you'd hovered a player in it.",
+			}},
+		},
+	},
+	{
 		version = "1.3.2", date = "2026-11-29", shipped = true,
 		sections = {
 			{ heading = "Changed", items = {

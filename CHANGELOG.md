@@ -2,6 +2,11 @@
 
 All notable changes to Worth Remembering are documented here.
 
+## [1.3.3] - 2026-12-06
+
+### Fixed
+- The Nearby window could cause a "tried to call the protected function" error when it showed or hid itself in combat, after you'd hovered a player in it.
+
 ## [1.3.2] - 2026-11-29
 
 ### Changed

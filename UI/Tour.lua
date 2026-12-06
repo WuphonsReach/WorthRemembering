@@ -89,37 +89,6 @@ ns.TOURS = {
 			text = "Thanks for using Worth Remembering!",
 		},
 	},
-	["v1.3"] = {
-		{
-			title = "What's new in 1.3",
-			text = "A quick look at what's new.",
-		},
-		{
-			page = "general", box = "Main", side = "right", marks = { "options.look" },
-			title = "Themes and fonts",
-			text = "Pick a theme: Default, Dark, or EllesmereUI if you use it. Dark and EllesmereUI turn checkboxes into toggles and restyle the color picker.\n\nNext to it, pick any font the game has or your other addons share. Both change after a reload.",
-		},
-		{
-			page = "radial menu", box = "Radial Menu", side = "right", marks = { "options.radial.style" },
-			title = "Wheel style",
-			text = "The radial menu comes in four styles now: Classic, Ring, Tiles, and List.\n\nRing shows the full name of the preset you point at in the middle. List opens below the cursor: move down to a row and release. Match theme picks Ring with the Dark and EllesmereUI themes.",
-		},
-		{
-			page = "general", box = "Disabling", side = "right", marks = { "options.disable" },
-			title = "Disabling",
-			text = "Turn Worth Remembering off entirely, or only while you're in certain places, like battlegrounds. While it's off nothing runs on its own.\n\n/wr and the minimap button still open the window, and /wr off and /wr on switch it quickly.",
-		},
-		{
-			page = "general", box = "Nearby Window", side = "right", marks = { "options.nearby.hideEmpty" },
-			title = "Nearby window",
-			text = "\"Hide it while nobody's listed\" tucks the Nearby window away while it's empty, and brings it back when someone notable shows up.",
-		},
-		{
-			tab = "about",
-			title = "That's all for 1.3",
-			text = "Thanks for using Worth Remembering!",
-		},
-	},
 	settings = {
 		{
 			title = "Settings tour",

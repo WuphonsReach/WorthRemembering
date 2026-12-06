@@ -176,10 +176,16 @@ local function rowTargetingUsed()
 	return settings.nearbySingleClick == "target" or settings.nearbyDoubleClick == "target"
 end
 
+-- a secure frame anchored to a row protects the whole window, so detach, not just hide
+local function detachTargetButton()
+	targetButton:Hide()
+	targetButton:ClearAllPoints()
+	targetButton.row = nil
+end
+
 local function hideTargetButton()
 	if targetButton and not InCombatLockdown() then
-		targetButton:Hide()
-		targetButton.row = nil
+		detachTargetButton()
 	end
 end
 
@@ -234,10 +240,7 @@ local function ensureTargetButton()
 
 	local combat = CreateFrame("Frame")
 	combat:RegisterEvent("PLAYER_REGEN_DISABLED")
-	combat:SetScript("OnEvent", function()
-		targetButton:Hide()
-		targetButton.row = nil
-	end)
+	combat:SetScript("OnEvent", detachTargetButton)
 	return targetButton
 end
 
